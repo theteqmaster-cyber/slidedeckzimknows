@@ -23,3 +23,7 @@ This interactive deck exists to present ZimKnows with cinematic precision—comb
 ---
 
 *ZimKnows Pitch Deck — Presenting Safety With Clarity.*
+
+---
+
+*Built by **Mphathisi Ndlovu** (`Teqmaster` / `Mphatic`) under **M.P.A.S** · [mphathisi.com](https://mphathisi.com) · [iDevMight29K](https://idevmight29k.vercel.app) · [@theteqmaster-cyber](https://github.com/theteqmaster-cyber)*
